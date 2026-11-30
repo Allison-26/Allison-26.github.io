@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".purpleheader").slideToggle());
+            $(".closex").click(() => $(".purpleheader").fadeOut());
+        }
+    )
+</script>
         <title> Allison_Gulick's Portfolio Site </title>
         <link rel="stylesheet" href="./style.css" />
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +29,9 @@
             <a href=" /Posters" class="links"> Poster Design </a> 
             <a href=" /Book Design" class="links"> Book Design </a> 
         </div>    
+        <div class="closex" >&#x2715; </div>
      </div>   
+    <div class = "hamburger" > &#9776; </div>
 <!-- HERO STATEMENT -->
         <div class="whitebody">
             <div class="hero-background">

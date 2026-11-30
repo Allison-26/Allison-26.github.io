@@ -1,21 +1,20 @@
 body {font-family: "open sans"; background-color: white; padding: 06px;}
 
-.butterfly {width: 100%; height: 2500px; object-fit: cover; object-position: center;}
+.butterfly {width: 100%; height: 924px; object-fit: cover; object-position: center;}
 
-.heroimage {width: 100%; height: 600px; object-fit: cover; object-position: center;}
-.herotype { color: white; font-size: 192px; text-align: center; margin: 32px;}
-.hero-background { background: url('./assets/blobss.jpg'); background-repeat: no-repeat; background-size: 100%; height: 1000px; display: flex;
+.heroimage {width: 100%; height: 500px; object-fit: cover; object-position: center;}
+.herotype { color: white; font-size: 60px; text-align: center; margin: 32px;}
+.hero-background { background: url('./assets/blobss.jpg'); background-repeat: no-repeat; background-size: 100%; width: 100%; height: 500px; display: flex;
     flex-direction: column; justify-content: center; align-items: center;}
 
-.quote { background-color: #FEEEFF; color: #A02BA4; height: 1500px; display: flex; flex-direction: column; justify-content: center; align-items: center;}
-.quotetype { color: #A02BA4; font-size: 192px; text-align: center; margin: 32px;}
-.paula {color: #A02BA4; font-size: 128px;text-align: center; margin: 32px;}
+.quote { background-color: #fb356a; color: white; height: 600px; display: flex; flex-direction: column; justify-content: center; align-items: center;}
+.quotetype { color: white; font-size: 48px; text-align: center; margin: 32px;}
+.paula {color: white; font-size: 32px; text-align: center; margin: 32px;}
 
-.paragraph {color: #A02BA4; font-size: 36px; text-align: left; margin: 20px 20px 150px 32px}
-.header {color: #A02BA4; font-size: 96px; text-align: left; margin: 150px 0px 0px 32px;}
+.paragraph {color: #A02BA4; font-size: 30px; text-align: left;}
+.header {color: #A02BA4; font-size: 48px; text-align: left; }
 
-.purpleheader {background-color: #A02BA4; color: white; display: flex; flex-direction: row;  justify-content: space-between;  
-               align-items: center; gap: 0.5rem; height:276px;}
+.purpleheader {}
 .purpleheaderchild { display: flex; flex-direction: row; justify-content: start; align-items: center; gap: 0.5rem; height:276px;}
 .purpleheaderchild2 {display: flex; flex-direction: row;  justify-content: end;  align-items: center; gap: 0.5rem; height:276px;}
 
@@ -23,14 +22,24 @@ body {font-family: "open sans"; background-color: white; padding: 06px;}
 
 .image-container { position: relative; width: fit-content;}
 
-.getstarted { color: white; background-color: #A02BA4; font-size: 80px; text-align: center; width: 700px; border-radius: 30px; 
+.getstarted {color: white; background-color: #A02BA4; font-size: 64px; text-align: center; border-radius: 30px; 
             padding: 30px; margin: 32px;}
 .getstarted:hover {cursor: pointer; background-color: #fb356a;}
 .getstarted:active {cursor: pointer; background-color: #FB9A70;}
 
 a {text-decoration: none; color: inherit;}
 
-.links {color:white; background-color:#A02BA4; font-size: 48px; text-align: right; padding: 8px 16px; border-radius: 20px; margin: 32px; }
+.purpleheader 
+{display: none; 
+background: #A02BA4; 
+width:100vw; 
+height:100vh; 
+position: absolute; 
+top: 0; 
+right: 0; 
+botton: 0; 
+left: 0; 
+z-index: 1;}
 .links:hover {cursor: pointer; background-color: #fb356a;}
 .links:active {cursor: pointer; background-color: #FB9A70;}
 
@@ -38,7 +47,7 @@ a {text-decoration: none; color: inherit;}
 .logo:hover {cursor: pointer; background-color: #fb356a;}
 .logo:active {cursor: pointer; background-color: #FB9A70;}
 
-.copyright {color:white; font-size: 30px; text-align: left; padding: 8px 16px; border-radius: 4px; margin: 32px; }
+.copyright {color:white; font-size: 24px; text-align: left; padding: 8px 16px; border-radius: 4px; margin: 32px; }
 
 .me {width: 30%; object-fit: cover; object-position: center;  margin: 20px 1650px 20px 1650px; padding:10px 20px; }
 
@@ -55,3 +64,45 @@ a {text-decoration: none; color: inherit;}
 
 .footer {background-color: #A02BA4; color: white; display: flex; flex-direction: column; align-items: center; padding: 50px 20px; gap: 20px;}
 .footer-links {display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 20px; }
+
+.hamburger { color: black; font-size: 20px;}
+.closex {font-size: 40px; color:black; position: absolute; top: 20px; right: 20px; z-index: 2;}
+
+/* {color:white; background-color:#A02BA4; font-size: 48px; text-align: right; padding: 8px 16px; border-radius: 20px; margin: 32px; } */
+
+@media screen and (min-width: 768px){ .purpleheader 
+{
+    background-color: #A02BA4; color: white; display: flex; flex-direction: row;  justify-content: space-between;  
+               align-items: center; gap: 0.5rem; height:276px;
+    background: none; 
+    width:auto; 
+    height:auto; 
+    position: relative; 
+    top: auto; 
+    right: auto; 
+    bottom: auto; 
+    left:auto; }
+}
+@media screen and (min-width: 768px) 
+{
+.hamburger {display:none;}
+.closex {display: none;}
+}
+
+.purplebackground {background-color:#FEEEFF;}
+
+.pagestext {color: #A02BA4; font-size: 26px; text-align: right; margin: 142px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
