@@ -11,8 +11,6 @@ body {font-family: "open sans"; background-color: white; padding: 06px;}
 .quotetype { color: white; font-size: 48px; text-align: center; margin: 32px;}
 .paula {color: white; font-size: 32px; text-align: center; margin: 32px;}
 
-.paragraph {color: #A02BA4; font-size: 30px; text-align: left;}
-.header {color: #A02BA4; font-size: 48px; text-align: left; }
 
 .purpleheader {}
 .purpleheaderchild { display: flex; flex-direction: row; justify-content: start; align-items: center; gap: 0.5rem; height:276px;}
@@ -51,14 +49,37 @@ z-index: 1;}
 
 .me {width: 30%; object-fit: cover; object-position: center;  margin: 20px 1650px 20px 1650px; padding:10px 20px; }
 
-.container { display:flex; flex-direction: row; justify-content: end; gap: 0.75rem }
-.child { display: flex; flex-direction: column; gap: 8px }
+.container {display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: flex-start;
+    gap: 1.5rem;}
+
+.child {display: flex;
+    flex-direction: column;
+    gap: 8px;}
 
 @media screen and (min-width: 320px) { .container {  display: flex; flex-direction: row; gap: 1.5rem; } }
 
-.bioparagraph {color: #A02BA4; font-size: 80px; text-align: left; margin: 20px 20px 150px 32px}
+.bioparagraph {color: #A02BA4; font-size: 80px; text-align: left; margin: 20px 20px 150px 32px;}
 
-.pic1 { display: block; width: 40%; margin: 0 auto;}
+.header {
+    color: #A02BA4;
+    font-size: 32px;
+    text-align: left;
+    margin-top: 0px;
+}
+.paragraph { color: #A02BA4;
+    font-size: 14px;
+    text-align: left;}
+
+
+
+.pic1 {
+    display: block;
+    width: 50%;
+    margin: 0px 0px 40px 100px;
+    padding: 0px;}
 
 .quote2 { background-color: #FEEEFF; color: #A02BA4; padding: 100px 0;}
 
@@ -91,7 +112,7 @@ z-index: 1;}
 
 .purplebackground {background-color:#FEEEFF;}
 
-.pagestext {color: #A02BA4; font-size: 26px; text-align: right; margin: 142px;}
+.pagestext {color: #A02BA4; font-size: 26px; text-align: left; margin: 142px}
 
 
 
