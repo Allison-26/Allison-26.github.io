@@ -1,47 +1,50 @@
-body {font-family: "open sans"; background-color: white; padding: 06px;}
+body {font-family: "open sans"; background-color: white; padding: 0px;}
 
 .butterfly {width: 100%; height: 924px; object-fit: cover; object-position: center;}
 
 .heroimage {width: 100%; height: 500px; object-fit: cover; object-position: center;}
-.herotype { color: white; font-size: 60px; text-align: center; margin: 32px;}
+.herotype { color: white; font-size: 105px; text-align: center; margin: 32px;}
 .hero-background { background: url('./assets/blobss.jpg'); background-repeat: no-repeat; background-size: 100%; width: 100%; height: 500px; display: flex;
     flex-direction: column; justify-content: center; align-items: center;}
 
 .quote { background-color: #fb356a; color: white; height: 600px; display: flex; flex-direction: column; justify-content: center; align-items: center;}
-.quotetype { color: white; font-size: 48px; text-align: center; margin: 32px;}
+.quotetype { color: white; font-size: 60px; text-align: center; margin: 32px;}
 .paula {color: white; font-size: 32px; text-align: center; margin: 32px;}
 
+.purpleheader { background-color: #A02BA4; color: white; display: flex; flex-direction: row;  justify-content: space-between;  align-items: center; height: 138px; width: 100%;}
 
-.purpleheader {}
-.purpleheaderchild { display: flex; flex-direction: row; justify-content: start; align-items: center; gap: 0.5rem; height:276px;}
-.purpleheaderchild2 {display: flex; flex-direction: row;  justify-content: end;  align-items: center; gap: 0.5rem; height:276px;}
+.purpleheaderchild { display: flex; flex-direction: row; justify-content: start; align-items: center;}
+.purpleheaderchild2 { display: flex; flex-direction: row; justify-content: end; align-items: center; gap: 54px; margin: 0px 48px 0px 0px;}
 
 .whitebody {background-color: white; color: #A02BA4;}
 
 .image-container { position: relative; width: fit-content;}
 
-.getstarted {color: white; background-color: #A02BA4; font-size: 64px; text-align: center; border-radius: 30px; 
+.getstarted {color: white; background-color: #A02BA4; font-size: 40px; text-align: center; border-radius: 30px; 
             padding: 30px; margin: 32px;}
-.getstarted:hover {cursor: pointer; background-color: #fb356a;}
+.getstarted:hover {cursor: pointer; background-color: #56BFE6;}
 .getstarted:active {cursor: pointer; background-color: #FB9A70;}
 
 a {text-decoration: none; color: inherit;}
 
-.purpleheader 
-{display: none; 
-background: #A02BA4; 
-width:100vw; 
-height:100vh; 
-position: absolute; 
-top: 0; 
-right: 0; 
-botton: 0; 
-left: 0; 
-z-index: 1;}
 .links:hover {cursor: pointer; background-color: #fb356a;}
 .links:active {cursor: pointer; background-color: #FB9A70;}
 
-.logo {color:white; background-color:#A02BA4; font-size: 48px; text-align: left; padding: 8px 16px; border-radius: 20px; margin: 32px;}
+.links {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    padding: 8px 6px;
+    border-radius: 20px;}
+
+.logo {
+    color: white;
+    font-size: 48px;
+    text-align: left;
+    margin: 0px 0px 0px 48px;
+    padding: 10px 8px;
+    border-radius: 20px;}
+
 .logo:hover {cursor: pointer; background-color: #fb356a;}
 .logo:active {cursor: pointer; background-color: #FB9A70;}
 
@@ -49,72 +52,154 @@ z-index: 1;}
 
 .me {width: 30%; object-fit: cover; object-position: center;  margin: 20px 1650px 20px 1650px; padding:10px 20px; }
 
-.container {display: flex;
-    flex-direction: row;
-    justify-content: start;
-    align-items: flex-start;
-    gap: 1.5rem;}
+.container {display: flex; flex-direction: row; justify-content: start; align-items: flex-start; gap: 1.5rem;}
 
-.child {display: flex;
-    flex-direction: column;
-    gap: 8px;}
+.child {display: flex; flex-direction: column; gap: 8px; width: 32%;}
 
 @media screen and (min-width: 320px) { .container {  display: flex; flex-direction: row; gap: 1.5rem; } }
 
 .bioparagraph {color: #A02BA4; font-size: 80px; text-align: left; margin: 20px 20px 150px 32px;}
 
-.header {
-    color: #A02BA4;
-    font-size: 32px;
-    text-align: left;
-    margin-top: 0px;
-}
-.paragraph { color: #A02BA4;
-    font-size: 14px;
-    text-align: left;}
+.paragraph { color: #A02BA4; font-size: 14px;text-align: left;}
 
-
-
-.pic1 {
+.pic1 {display: block; width: 762px;}
+.pic2 {
     display: block;
-    width: 50%;
-    margin: 0px 0px 40px 100px;
-    padding: 0px;}
+    width: 619px;
+}
 
 .quote2 { background-color: #FEEEFF; color: #A02BA4; padding: 100px 0;}
 
-.footer {background-color: #A02BA4; color: white; display: flex; flex-direction: column; align-items: center; padding: 50px 20px; gap: 20px;}
-.footer-links {display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 20px; }
+.footer {
+    background-color: #A02BA4;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 674px;
+    padding: 0px;
+    gap: 0px;}
+
+.footerlinks {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin-top: 78px;}
 
 .hamburger { color: black; font-size: 20px;}
 .closex {font-size: 40px; color:black; position: absolute; top: 20px; right: 20px; z-index: 2;}
 
 /* {color:white; background-color:#A02BA4; font-size: 48px; text-align: right; padding: 8px 16px; border-radius: 20px; margin: 32px; } */
 
-@media screen and (min-width: 768px){ .purpleheader 
-{
-    background-color: #A02BA4; color: white; display: flex; flex-direction: row;  justify-content: space-between;  
-               align-items: center; gap: 0.5rem; height:276px;
-    background: none; 
-    width:auto; 
-    height:auto; 
-    position: relative; 
-    top: auto; 
-    right: auto; 
-    bottom: auto; 
-    left:auto; }
-}
-@media screen and (min-width: 768px) 
+@media screen and (min-width: 768px) {
+    .purpleheader {
+        background-color: #A02BA4;
+        color: white;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+        height: 138px;
+        width: 100%;
+        position: relative; }}
+
+@media screen and (min-width: 1200px) 
 {
 .hamburger {display:none;}
-.closex {display: none;}
+.closex {display: none;}}
+
+.purplebackground {
+    background-color: #FEEEFF;
+    padding-top: 140px;
+    padding-bottom: 1px;
 }
 
-.purplebackground {background-color:#FEEEFF;}
+.pagestext { color: #A02BA4; font-size: 26px; text-align: left; margin-top: 45px;}
+.subheader { color: #A02BA4; font-size: 20px; text-align: left; margin-top: 32px;}
+.PBPheader { color: #A02BA4; font-size: 60px; text-align: left; margin: 0px;}
 
-.pagestext {color: #A02BA4; font-size: 26px; text-align: left; margin: 142px}
+.container2 {display: flex; flex-direction: row; justify-content: start; align-items: flex-start; gap: 75px; margin-left: 109px; margin-right: 112px; margin-bottom: 137px;}
+.child2 {display: flex; flex-direction: column; width: 452px;}
+
+.footerlogo {
+    color: white;
+    font-size: 64px;
+    text-align: center;
+    margin: 130px 0px 0px 0px;
+    padding: 10px 8px;
+    border-radius: 20px;}
+
+.footerlogo:hover {cursor: pointer; background-color: #fb356a;}
+.footerlogo:active {cursor: pointer; background-color: #FB9A70;}
+
+.footerlink {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    padding: 8px 6px;
+    border-radius: 20px;}
+
+.footerlink:hover {cursor: pointer; background-color: #fb356a;}
+.footerlink:active {cursor: pointer; background-color: #FB9A70;}
+
+.footericons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 85px;
+    margin-top: 85px;}
+
+.footercopyright {
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 68px;}
+
+.PBPheader {
+    color: #A02BA4;
+    font-size: 60px;
+    text-align: left;
+    margin: 0px;}
+
+.PBPtitle {
+    color: white;
+    font-size: 100px;
+    text-align: center;
+    margin: 0px;}
+
+.photographyheader {
+    background-color: #fb356a;
+    width: 100% px;
+    height: 382px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;}
+
+.footericons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 84px;
+    position: relative;
+    z-index: 1;}
+
+.footericons a {
+    display: block;
+    cursor: pointer;}
+
+.footericons img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;}
 
 
+.header {color: #A02BA4;font-size: 60px; text-align: left; margin-top: 0px;}
 
 
 
