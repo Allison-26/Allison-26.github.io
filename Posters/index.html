@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".purpleheader").slideToggle());
+            $(".closex").click(() => $(".purpleheader").fadeOut());
+        }
+    )
+</script>
         <title>Allison_Gulick's Portfolio Site</title>
         <link rel="stylesheet" href="../style.css" />
 
@@ -9,54 +19,44 @@
 
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
-
     <body>
-        <!-- HEADER -->
-        <div class="purpleheader">
-            <div class="purpleheaderchild">
-                <a href="/">
-                    <h1 class="logo">Allison Gulick</h1>
-                </a>
-            </div>
-
-            <div class="purpleheaderchild2">
-                <a href="/About" class="links">About</a>
-                <a href="/Photography" class="links">Photography</a>
-                <a href="/Posters" class="links">Poster Design</a>
-                <a href="/Book Design" class="links">Book Design</a>
-            </div>
-        </div>
-
-        <!-- PAGE TITLE -->
+<!-- HEADER -->
+<div class="purpleheader">
+    <div class="purpleheaderchild">
+        <a href="/"> <h1 class="logo">ALLISON GULICK</h1> </a>
+    </div>
+    <div class="purpleheaderchild2">
+        <a href="/About" class="links">About</a>
+        <a href="/Photography" class="links">Photography</a>
+        <a href="/Posters" class="links">Poster Design</a>
+        <a href="/Book Design/index.html" class="links">Book Design</a>
+    </div>
+    <div class="closex">&#x2715;</div>
+</div>
+<div class="hamburger">&#9776;</div>
+<!-- PAGE TITLE -->
         <div class="photographyheader">
             <h1 class="PBPtitle">POSTER DESIGN</h1>
         </div>
-
-        <!-- AG AS AI -->
+<!-- AG AS AI -->
         <div class="purplebackground">
-
             <div class="container2">
-                <img src="/assets/Poster 1.jpg" alt="Ag as AI" class="pic2"/>
-
+                <img src="/assets/Poster 1.jpg" alt="Ag as AI" class="pic1"/>
                 <div class="child2">
                     <h3 class="PBPheader">AG AS AI</h3>
                     <h3 class="subheader">Adobe Photoshop // Adobe Illustrator  //  2024 </h3>
-                    <p class="paragraph">
-                        For this poster, I explored how generative AI can disrupt originality and the 
+                    <p class="paragraph"> For this poster, I explored how generative AI can disrupt originality and the 
                         creative process. I chose to use my own self-portrait to represent my personal 
                         concerns with the growing influence of AI in art. Glitching, layered typography, 
                         and masking show AI overwhelming and taking over the image, while the words 
                         “Substitution,” “Contamination,” and “Invasion” emphasize its intrusiveness. 
                         I also incorporated handwritten text on my skin to represent the human side of 
-                        creativity and the importance of originality.
-                    </p>
+                        creativity and the importance of originality.</p>
                 </div>
             </div>
-
-            <!-- CREATE AND CURATE -->
+<!-- CREATE AND CURATE -->
             <div class="container2">
-                <img src="/assets/Poster 2.jpg" alt="Create and Curate" class="pic2"/>
-
+                <img src="/assets/Poster 2.jpg" alt="Create and Curate" class="pic1"/>
                 <div class="child2">
                     <h3 class="PBPheader">CREATE AND CURATE</h3>
                     <h3 class="subheader"> Adobe Illustrator  //  2026</h3>
@@ -68,11 +68,9 @@
                         with a real client and helped build my confidence as a designer.</p>
                 </div>
             </div>
-
-            <!-- SOMETHING NEEDS TO CHANGE -->
+<!-- SOMETHING NEEDS TO CHANGE -->
             <div class="container2">
-                <img src="/assets/Poster 3.jpg" alt="Something Needs to Change" class="pic2"/>
-
+                <img src="/assets/Poster 3.jpg" alt="Something Needs to Change" class="pic1"/>
                 <div class="child2">
                     <h3 class="PBPheader">SOMETHING NEEDS TO CHANGE</h3>
                     <h3 class="subheader"> Adobe Illustrator  //  2023</h3>
@@ -82,39 +80,31 @@
                         cyberbullying, red represents physical bullying, and green represents social bullying 
                         and the feelings of isolation and exclusion it can create. I wanted each poster to feel 
                         distinct while still working together as a cohesive campaign that raises awareness about 
-                        the different forms bullying can take.
-                    </p>
+                        the different forms bullying can take. </p>
                 </div>
             </div>
-
         </div>
-
-       <!-- FOOTER -->
-<div class="footer">
-    <h1 class="footerlogo">
-        <a href="/index.html">Allison Gulick</a>
-    </h1>
-    <div class="footerlinks">
-        <a href="/About" class="footerlink">About</a>
-        <a href="/Photography" class="footerlink">Photography</a>
-        <a href="/Posters" class="footerlink">Poster Design</a>
-        <a href="/Book Design" class="footerlink">Book Design</a>
+<!-- FOOTER -->
+    <div class="footer">
+            <h1 class="footerlogo">
+            <a href="/index.html">ALLISON GULICK</a>
+            </h1>
+        <div class="footerlinks">
+            <a href="/About" class="footerlink">About</a>
+            <a href="/Photography" class="footerlink">Photography</a>
+            <a href="/Posters" class="footerlink">Poster Design</a>
+            <a href="/Book Design/index.html" class="footerlink">Book Design</a>
+        </div>
+        <div class="footericons">
+            <a href="https://www.linkedin.com/in/allisongulick/">
+                <img src="/assets/linkedin.png" alt="linkedIn"> </a>
+            <a href="https://www.instagram.com/allisongulick26">
+                <img src="/assets/instagram.png" alt="instagram"> </a>
+            <a href="mailto:agulick520@gmail.com">
+                <img src="/assets/email.png" alt="email"> </a>
+        </div>
+        <div class="footercopyright"> Copyright© 2026 Allison Gulick </div>
     </div>
-    <div class="footericons">
-        <a href="https://www.linkedin.com/in/allisongulick/">
-            <img src="/assets/linkedin.png" alt="linkedIn">
-        </a>
-        <a href="https://www.instagram.com/allisongulick26">
-            <img src="/assets/instagram.png" alt="instagram">
-        </a>
-        <a href="mailto:agulick520@gmail.com">
-            <img src="/assets/email.png" alt="email">
-        </a>
-    </div>
-    <div class="footercopyright">
-        Copyright© 2026 Allison Gulick
-    </div>
-</div>
     </body>
 </html>
 </html>

@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".purpleheader").slideToggle());
+            $(".closex").click(() => $(".purpleheader").fadeOut());
+        }
+    )
+</script>
         <title>Allison_Gulick's Portfolio Site</title>
         <link rel="stylesheet" href="../style.css" />
 
@@ -9,71 +19,56 @@
 
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
-
     <body>
-        <!-- HEADER -->
-        <div class="purpleheader">
-            <div class="purpleheaderchild">
-                <a href="/">
-                    <h1 class="logo">Allison Gulick</h1>
-                </a>
-            </div>
-
-            <div class="purpleheaderchild2">
-                <a href="/About" class="links">About</a>
-                <a href="/Photography" class="links">Photography</a>
-                <a href="/Posters" class="links">Poster Design</a>
-                <a href="/Book Design" class="links">Book Design</a>
-            </div>
-        </div>
-
-        <!-- PAGE TITLE -->
-        <div class="photographyheader">
-            <h1 class="PBPtitle">BOOK DESIGN</h1>
-        </div>
-         <!-- IN COLD BLOOD -->
+<!-- HEADER -->
+<div class="purpleheader">
+    <div class="purpleheaderchild">
+        <a href="/"> <h1 class="logo">ALLISON GULICK</h1> </a>
+    </div>
+    <div class="purpleheaderchild2">
+        <a href="/About" class="links">About</a>
+        <a href="/Photography" class="links">Photography</a>
+        <a href="/Posters" class="links">Poster Design</a>
+        <a href="/Book Design/index.html" class="links">Book Design</a>
+    </div>
+    <div class="closex">&#x2715;</div>
+</div>
+<div class="hamburger">&#9776;</div>
+<!-- PAGE TITLE -->
+        <div class="photographyheader"> <h1 class="PBPtitle">BOOK DESIGN</h1> </div>
+<!-- IN COLD BLOOD -->
           <div class="purplebackground">
-
             <div class="container2">
                 <img src="/assets/Book 2.jpg" alt="In Cold Blood" class="pic1"/>
-
                 <div class="child2">
                     <h3 class="PBPheader">IN COLD BLOOD</h3>
                     <h3 class="subheader">Adobe Photoshop  //  Adobe Illustrator  //  2023  </h3>
-                    <p class="paragraph">
-                        For this project, I created an alternative book cover for In Cold Blood using
-                         abstract and illustrative elements. I chose a black and red color palette to
-                          reflect the eerie tension of the true murder case, featuring an illustration of 
-                          the Clutter family home and images of the victims and convicted criminals. 
-                          A typewriter font adds to the investigative tone of the story. I wanted the cover 
-                          to reflect  how incomplete information can distort our understanding of the truth.
-                    </p>
+                    <p class="paragraph"> For this project, I created an alternative book cover for In Cold 
+                        Blood using abstract and illustrative elements. I chose a black and red color palette 
+                        to reflect the eerie tension of the true murder case, featuring an illustration of the 
+                        Clutter family home and images of the victims and convicted criminals. A typewriter 
+                        font adds to the investigative tone of the story. I wanted the cover to reflect  
+                        how incomplete information can distort our understanding of the truth.</p>
                 </div>
             </div>
-
         <!-- ANATOMY -->
             <div class="container2">
                 <img src="/assets/Book 1.jpg" alt="Anatomy" class="pic1"/>
-
                 <div class="child2">
                     <h3 class="PBPheader">ANATOMY</h3>
                     <h3 class="subheader">Adobe Photoshop  //  Adobe Indesign  //  2025 </h3>
-                    <p class="paragraph">
-                       This collaborative book project reinterprets Aesop’s Fables through the metaphor of 
-                       human anatomy. Working within a shared grid, typography, and color system, I designed 
-                       individual spreads that paired each fable with a specific part of the body. I 
-                       photographed anatomical forms from a textbook and color graded them in Photoshop to match 
-                       the colors of each assigned body system. Using InDesign, I combined imagery, typography,
-                       and negative space to create visual hierarchy while keeping each spread cohesive within
-                       the larger book.
-                    </p>
+                    <p class="paragraph"> This collaborative book project reinterprets Aesop’s Fables 
+                        through the metaphor of human anatomy. Working within a shared grid, typography, and 
+                        color system, I designed individual spreads that paired each fable with a specific 
+                        part of the body. I photographed anatomical forms from a textbook and color graded them 
+                        in Photoshop to match the colors of each assigned body system. Using InDesign, I 
+                        combined imagery, typography,and negative space to create visual hierarchy while 
+                        keeping each spread cohesive within the larger book.</p>
                 </div>
             </div>
-
-            <!-- THIS IS WATER -->
+<!-- THIS IS WATER -->
             <div class="container2">
                 <img src="/assets/Book 3.jpg" alt="This is Water" class="pic1"/>
-
                 <div class="child2">
                     <h3 class="PBPheader">THIS IS WATER</h3>
                     <h3 class="subheader">Adobe Indesign  //  Adobe Illustrator  //  2026 </h3>
@@ -85,34 +80,27 @@
                         from changing your perspective and challenging your usual way of thinking.</p>
                 </div>
             </div>
-
         </div>
-
-        <!-- FOOTER -->
-<div class="footer">
-    <h1 class="footerlogo">
-        <a href="/index.html">Allison Gulick</a>
-    </h1>
-    <div class="footerlinks">
-        <a href="/About" class="footerlink">About</a>
-        <a href="/Photography" class="footerlink">Photography</a>
-        <a href="/Posters" class="footerlink">Poster Design</a>
-        <a href="/Book Design" class="footerlink">Book Design</a>
+<!-- FOOTER -->
+    <div class="footer">
+            <h1 class="footerlogo">
+            <a href="/index.html">ALLISON GULICK</a>
+            </h1>
+        <div class="footerlinks">
+            <a href="/About" class="footerlink">About</a>
+            <a href="/Photography" class="footerlink">Photography</a>
+            <a href="/Posters" class="footerlink">Poster Design</a>
+            <a href="/Book Design/index.html" class="footerlink">Book Design</a>
+        </div>
+        <div class="footericons">
+            <a href="https://www.linkedin.com/in/allisongulick/">
+                <img src="/assets/linkedin.png" alt="linkedIn"> </a>
+            <a href="https://www.instagram.com/allisongulick26">
+                <img src="/assets/instagram.png" alt="instagram"> </a>
+            <a href="mailto:agulick520@gmail.com">
+                <img src="/assets/email.png" alt="email"> </a>
+        </div>
+        <div class="footercopyright"> Copyright© 2026 Allison Gulick </div>
     </div>
-    <div class="footericons">
-        <a href="https://www.linkedin.com/in/allisongulick/">
-            <img src="/assets/linkedin.png" alt="linkedIn">
-        </a>
-        <a href="https://www.instagram.com/allisongulick26">
-            <img src="/assets/instagram.png" alt="instagram">
-        </a>
-        <a href="mailto:agulick520@gmail.com">
-            <img src="/assets/email.png" alt="email">
-        </a>
-    </div>
-    <div class="footercopyright">
-        Copyright© 2026 Allison Gulick
-    </div>
-</div>
     </body>
 </html>

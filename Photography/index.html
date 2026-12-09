@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".purpleheader").slideToggle());
+            $(".closex").click(() => $(".purpleheader").fadeOut());
+        }
+    )
+</script>
         <title>Allison_Gulick's Portfolio Site</title>
         <link rel="stylesheet" href="../style.css" />
 
@@ -10,38 +20,35 @@
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
      <body>
- <!-- HEADER -->
-        <div class="purpleheader">
-             <div class="purpleheaderchild">
-                <a href="/">
-                    <h1 class="logo">Allison Gulick</h1>
-                </a>
-            </div>
-            <div class="purpleheaderchild2">
-                <a href="/About" class="links">About</a>
-                <a href="/Photography" class="links">Photography</a>
-                <a href="/Posters" class="links">Poster Design</a>
-                <a href="/Book Design" class="links">Book Design</a>
-            </div>
-        </div>
-<!-- PAGE TITLE -->
-       <div class="photographyheader">
-    <h1 class="PBPtitle">PHOTOGRAPHY</h1>
+<!-- HEADER -->
+<div class="purpleheader">
+    <div class="purpleheaderchild">
+        <a href="/"> <h1 class="logo">ALLISON GULICK</h1> </a>
+    </div>
+    <div class="purpleheaderchild2">
+        <a href="/About" class="links">About</a>
+        <a href="/Photography" class="links">Photography</a>
+        <a href="/Posters" class="links">Poster Design</a>
+        <a href="/Book Design/index.html" class="links">Book Design</a>
+    </div>
+    <div class="closex">&#x2715;</div>
 </div>
- <!-- FLORAL BUZZ -->
+<div class="hamburger">&#9776;</div>
+<!-- PAGE TITLE -->
+       <div class="photographyheader"> 
+        <h1 class="PBPtitle">PHOTOGRAPHY</h1>
+        </div>
+<!-- FLORAL BUZZ -->
            <div class="purplebackground">
-
-    <div class="container2">
+           <div class="container2">
                 <img src="/assets/Photo 3.jpg" alt="Floral Buzz" class="pic1"/>
                 <div class="child2">
                     <h3 class="PBPheader">FLORAL BUZZ</h3>
                     <h3 class="subheader">Canon 70D // 2024</h3>
-                    <p class="paragraph"> This photograph explores the use of dominant color through the 
-                        bright pink of a flower against its green and yellow surroundings. The strong 
-                        contrast draws attention to the flower and the bee, creating a clear focal point. 
-                        This project made me more aware of the small details around me and changed the way 
-                        I view everyday moments.
-                    </p>
+                    <p class="paragraph"> This photograph explores the use of dominant color through the bright 
+                        pink of a flower against its green and yellow surroundings. The strong contrast draws 
+                        attention to the flower and the bee, creating a clear focal point. This project made
+                        me more aware of the small details around me and changed the way I view everyday moments.</p>
                 </div>
             </div>
  <!-- SOLES SHOW SOULS -->
@@ -50,13 +57,11 @@
                 <div class="child2">
                     <h3 class="PBPheader">SOLES SHOW SOULS</h3>
                     <h3 class="subheader">Pentax k1000 // 2025</h3>
-                    <p class="paragraph">
-                        For this project, I photographed the shoes of fellow college students as an 
-                        alternative to traditional portraiture. I chose the title Soles Show Souls because 
-                        shoes can reveal a lot about personality, style, and individuality. Using a film 
-                        camera and developing the photographs myself in the darkroom allowed me to be 
-                        involved in every part of the process.
-                    </p>
+                    <p class="paragraph"> For this project, I photographed the shoes of fellow college students 
+                        as an alternative to traditional portraiture. I chose the title Soles Show Souls 
+                        because shoes can reveal a lot about personality, style, and individuality. Using a 
+                        film camera and developing the photographs myself in the darkroom allowed me to be 
+                        involved in every part of the process.</p>
                 </div>
             </div>
 <!-- BULLSEYE -->
@@ -65,41 +70,34 @@
                 <div class="child2">
                     <h3 class="PBPheader">BULLSEYE</h3>
                     <h3 class="subheader">Canon 70D // 2025</h3>
-                    <p class="paragraph">
-                        For this photojournalism project, I followed my high school golf coach through her 
-                        daily life to show the many roles she takes on. While I photographed her coaching 
-                        golf and teaching in the classroom, I was especially interested in the archery club 
-                        she led. I never got to see that side of her, and this project gave me a new 
-                        perspective on the impact she has beyond the golf course.
-                    </p>
+                    <p class="paragraph"> For this photojournalism project, I followed my high school golf 
+                        coach through her daily life to show the many roles she takes on. While I photographed 
+                        her coaching golf and teaching in the classroom, I was especially interested in the 
+                        archery club she led. I never got to see that side of her, and this project gave me a 
+                        new perspective on the impact she has beyond the golf course.</p>
                 </div>
             </div>
         </div>
 <!-- FOOTER -->
-<div class="footer">
-    <h1 class="footerlogo">
-        <a href="/index.html">Allison Gulick</a>
-    </h1>
-    <div class="footerlinks">
-        <a href="/About" class="footerlink">About</a>
-        <a href="/Photography" class="footerlink">Photography</a>
-        <a href="/Posters" class="footerlink">Poster Design</a>
-        <a href="/Book Design" class="footerlink">Book Design</a>
+    <div class="footer">
+            <h1 class="footerlogo">
+            <a href="/index.html">ALLISON GULICK</a>
+            </h1>
+        <div class="footerlinks">
+            <a href="/About" class="footerlink">About</a>
+            <a href="/Photography" class="footerlink">Photography</a>
+            <a href="/Posters" class="footerlink">Poster Design</a>
+            <a href="/Book Design/index.html" class="footerlink">Book Design</a>
+        </div>
+        <div class="footericons">
+            <a href="https://www.linkedin.com/in/allisongulick/">
+                <img src="/assets/linkedin.png" alt="linkedIn"> </a>
+            <a href="https://www.instagram.com/allisongulick26">
+                <img src="/assets/instagram.png" alt="instagram"> </a>
+            <a href="mailto:agulick520@gmail.com">
+                <img src="/assets/email.png" alt="email"> </a>
+        </div>
+        <div class="footercopyright"> Copyright© 2026 Allison Gulick </div>
     </div>
-    <div class="footericons">
-        <a href="https://www.linkedin.com/in/allisongulick/">
-            <img src="/assets/linkedin.png" alt="linkedIn">
-        </a>
-        <a href="https://www.instagram.com/allisongulick26">
-            <img src="/assets/instagram.png" alt="instagram">
-        </a>
-        <a href="mailto:agulick520@gmail.com">
-            <img src="/assets/email.png" alt="email">
-        </a>
-    </div>
-    <div class="footercopyright">
-        Copyright© 2026 Allison Gulick
-    </div>
-</div>
     </body>
 </html>
