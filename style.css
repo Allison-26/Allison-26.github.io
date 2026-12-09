@@ -397,22 +397,31 @@ a {text-decoration: none;
 
 
 @media screen and (min-width: 1200px) {
-    .hamburger {display:none;}
-    .closex {display: none;}
-    .purpleheader {
-        background-color: #A02BA4;
-        color: white;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        gap: 0.5rem;
-        height: 138px;
-        width: 100%;
-        position: relative;}
-    
-    .container {  display: flex; flex-direction: row; gap: 1.5rem; align-items: flex-start; }
-    .container2 {  display: flex; flex-direction: row; gap: 1.5rem; align-items: flex-start; }
+
+.hamburger {display:none;}
+
+.closex {display: none;}
+
+.purpleheader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 138px;
+    position: relative;
+    padding: 0px;}
+
+.purpleheaderchild2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    gap: 54px;
+    margin: 0px 48px 0px 0px;}
+
+.container {  display: flex; flex-direction: row; gap: 1.5rem; align-items: flex-start; }
+.container2 {  display: flex; flex-direction: row; gap: 1.5rem; align-items: flex-start; }
     
 .hero-background {
     height: 500px;}
@@ -432,8 +441,8 @@ a {text-decoration: none;
     gap: 75px;
     margin: 137px 112px 137px 109px;}
 
-    .child3 {
-    width: 45%;}
+.child3 {
+width: 45%;}
 
 .header {
     font-size: 48px;}
